@@ -1,0 +1,141 @@
+{
+  "users": [
+    {
+      "id": "usr_admin",
+      "role": "admin",
+      "displayName": "Administrateur hD",
+      "email": "admin@hd.local",
+      "createdAt": "2026-05-10T23:31:54.575Z"
+    }
+  ],
+  "patients": [
+    {
+      "id": "pat_demo",
+      "firstName": "Anne",
+      "lastName": "Dupont",
+      "birthDate": "1978-04-12",
+      "address": "Avenue de la Gare 12, 1860 Aigle",
+      "phone": "+41 78 000 00 00",
+      "email": "anne.dupont@example.ch",
+      "insurance": "Assurance demo",
+      "allergies": [
+        "Penicilline"
+      ],
+      "treatments": [
+        "Traitement demo"
+      ],
+      "history": [
+        "Hypertension suivie"
+      ],
+      "primaryDoctor": "Dr. Demo",
+      "emergencyContact": "+41 79 000 00 00",
+      "createdAt": "2026-05-10T23:31:54.594Z",
+      "updatedAt": "2026-05-10T23:31:54.594Z"
+    },
+    {
+      "id": "pat_9a319089e72beb83",
+      "firstName": "Demo",
+      "lastName": "MVP",
+      "birthDate": "",
+      "address": "",
+      "phone": "",
+      "email": "demo.mvp@hd.local",
+      "insurance": "",
+      "allergies": [],
+      "treatments": [],
+      "history": [],
+      "primaryDoctor": "",
+      "emergencyContact": "",
+      "createdAt": "2026-05-10T23:32:32.733Z",
+      "updatedAt": "2026-05-10T23:32:32.733Z"
+    },
+    {
+      "id": "pat_0fdb2d4045d4d632",
+      "firstName": "Demo",
+      "lastName": "MVP",
+      "birthDate": "",
+      "address": "",
+      "phone": "",
+      "email": "demo.mvp@hd.local",
+      "insurance": "",
+      "allergies": [],
+      "treatments": [],
+      "history": [],
+      "primaryDoctor": "",
+      "emergencyContact": "",
+      "createdAt": "2026-05-10T23:33:49.559Z",
+      "updatedAt": "2026-05-10T23:33:49.559Z"
+    }
+  ],
+  "encounters": [],
+  "nursingReports": [],
+  "documents": [],
+  "appointments": [],
+  "consents": [],
+  "notifications": [],
+  "auditLogs": [
+    {
+      "id": "aud_3773a83e6f4023cf",
+      "actor": "test-admin",
+      "action": "CREATE_PATIENT",
+      "entityType": "patient",
+      "entityId": "pat_9a319089e72beb83",
+      "metadata": {},
+      "createdAt": "2026-05-10T23:32:32.733Z"
+    },
+    {
+      "id": "aud_bfd59c07d2db004b",
+      "actor": "test-admin",
+      "action": "CREATE_PATIENT",
+      "entityType": "patient",
+      "entityId": "pat_0fdb2d4045d4d632",
+      "metadata": {},
+      "createdAt": "2026-05-10T23:33:49.559Z"
+    },
+    {
+      "id": "aud_0eff597a74ab01cb",
+      "actor": "test-admin",
+      "action": "READ_PATIENT",
+      "entityType": "patient",
+      "entityId": "pat_0fdb2d4045d4d632",
+      "metadata": {},
+      "createdAt": "2026-05-10T23:33:49.576Z"
+    },
+    {
+      "id": "aud_a8a4b0bf73134f21",
+      "actor": "demo-admin",
+      "action": "LIST_PATIENTS",
+      "entityType": "patient",
+      "entityId": "all",
+      "metadata": {},
+      "createdAt": "2026-05-10T23:44:21.148Z"
+    },
+    {
+      "id": "aud_e87b8d1c6103a151",
+      "actor": "demo-admin",
+      "action": "READ_PATIENT",
+      "entityType": "patient",
+      "entityId": "pat_demo",
+      "metadata": {},
+      "createdAt": "2026-05-10T23:44:21.175Z"
+    },
+    {
+      "id": "aud_e406bd1c0a24cb10",
+      "actor": "demo-admin",
+      "action": "LIST_PATIENTS",
+      "entityType": "patient",
+      "entityId": "all",
+      "metadata": {},
+      "createdAt": "2026-05-10T23:45:05.926Z"
+    },
+    {
+      "id": "aud_fe4bb3052d6dafeb",
+      "actor": "demo-admin",
+      "action": "READ_PATIENT",
+      "entityType": "patient",
+      "entityId": "pat_demo",
+      "metadata": {},
+      "createdAt": "2026-05-10T23:45:06.009Z"
+    }
+  ]
+}

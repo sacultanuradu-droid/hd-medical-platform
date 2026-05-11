@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>hD - Prototype cliquable</title>
+    <link rel="stylesheet" href="/prototype.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="sidebar-brand" href="/cover.html" aria-label="Page de garde hD">
+          <img src="/assets/logo-h-docteur.png" alt="hD Docteur Doktor Dottore">
+        </a>
+        <div class="profile-switch">
+          <label for="persona">Profil demo</label>
+          <select id="persona">
+            <option value="patient">Patient</option>
+            <option value="doctor">Medecin</option>
+            <option value="nurse">Infirmiere</option>
+            <option value="admin">Administration</option>
+          </select>
+        </div>
+        <nav id="app-nav" class="app-nav" aria-label="Navigation application"></nav>
+        <div class="sidebar-status">
+          <span class="status-dot"></span>
+          <div>
+            <strong>Environnement demo</strong>
+            <small>Donnees fictives securisees</small>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-shell">
+        <header class="workspace-header">
+          <div>
+            <p id="persona-label" class="eyebrow">Portail patient</p>
+            <h1 id="screen-title">Vue d'ensemble</h1>
+          </div>
+          <div class="header-actions">
+            <button class="ghost-button" data-action="showArchitecture">Architecture</button>
+            <button class="primary-button" data-action="bookAppointment">Nouveau rendez-vous</button>
+          </div>
+        </header>
+
+        <section id="screen-root" class="screen-root" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <div id="modal" class="modal" aria-hidden="true">
+      <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" data-action="closeModal" aria-label="Fermer">x</button>
+        <h2 id="modal-title">Action</h2>
+        <div id="modal-content"></div>
+      </div>
+    </div>
+
+    <script src="/prototype.js"></script>
+  </body>
+</html>

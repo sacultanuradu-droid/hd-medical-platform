@@ -1,0 +1,78 @@
+openapi: 3.1.0
+info:
+  title: hD Medical Platform MVP API
+  version: 0.1.0
+servers:
+  - url: http://localhost:4000
+paths:
+  /api/health:
+    get:
+      summary: Health check
+      responses:
+        "200":
+          description: OK
+  /api/auth/swissid/mock:
+    post:
+      summary: Mock SwissID login for MVP development
+      responses:
+        "201":
+          description: User session created
+  /api/patients:
+    get:
+      summary: List patients
+      responses:
+        "200":
+          description: Patient list
+    post:
+      summary: Create patient
+      responses:
+        "201":
+          description: Patient created
+  /api/patients/{patientId}:
+    get:
+      summary: Read complete patient record
+      parameters:
+        - name: patientId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Patient record
+  /api/patients/{patientId}/encounters:
+    post:
+      summary: Add medical consultation note
+      parameters:
+        - name: patientId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "201":
+          description: Encounter created
+  /api/patients/{patientId}/documents:
+    post:
+      summary: Upload medical document
+      parameters:
+        - name: patientId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "201":
+          description: Document uploaded
+  /fhir/Patient/{patientId}:
+    get:
+      summary: FHIR Patient resource
+      parameters:
+        - name: patientId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: FHIR Patient

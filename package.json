@@ -1,0 +1,13 @@
+{
+  "name": "hd-medical-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MVP hD pour dossiers medicaux, coordination domicile/ambulatoire et stockage documentaire securise.",
+  "scripts": {
+    "start": "node apps/api/server.js",
+    "check": "node --check apps/api/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

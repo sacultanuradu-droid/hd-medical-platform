@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>hD Medical Platform Prototype</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#prototype" aria-label="hD Docteur">
+        <img src="/assets/logo-h-docteur.png" alt="hD Docteur Doktor Dottore">
+      </a>
+      <nav class="main-nav" aria-label="Navigation prototype">
+        <a href="#prototype">Prototype</a>
+        <a href="#screens">Ecrans</a>
+        <a href="#demo">Demo live</a>
+        <a href="#architecture">Architecture</a>
+      </nav>
+      <div class="role-switcher">
+        <span>Vue</span>
+        <select id="role">
+          <option value="admin">Admin</option>
+          <option value="doctor">Medecin</option>
+          <option value="nurse">Infirmiere</option>
+          <option value="imaging">Imagerie</option>
+          <option value="laboratory">Laboratoire</option>
+          <option value="patient">Patient</option>
+        </select>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="prototype">
+        <div class="hero-copy">
+          <p class="eyebrow">Prototype MVP hD</p>
+          <h1>Dossier medical suisse, coordination domicile et ambulatoire.</h1>
+          <p>Une experience securisee pour patients, medecins, infirmieres, imagerie, laboratoire et administration, avec trajectoire SwissID, FHIR, HL7 et DICOM.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#screens">Voir les ecrans</a>
+            <a class="button secondary" href="#demo">Tester la demo</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Apercu du portail medical hD">
+          <div class="device">
+            <div class="device-bar">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="dashboard-shot">
+              <div class="shot-sidebar">
+                <img src="/assets/logo-h-docteur.png" alt="">
+                <span>Dossier</span>
+                <span>Documents</span>
+                <span>Imagerie</span>
+                <span>Planning</span>
+              </div>
+              <div class="shot-main">
+                <div class="shot-title"></div>
+                <div class="shot-metrics">
+                  <b>100k+</b><b>FHIR</b><b>DICOM</b>
+                </div>
+                <div class="shot-row"></div>
+                <div class="shot-row short"></div>
+                <div class="scan-preview">
+                  <div></div>
+                  <div></div>
+                  <div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen-gallery" id="screens">
+        <div class="section-heading">
+          <p class="eyebrow">Images de synthese</p>
+          <h2>Toutes les pages principales du prototype</h2>
+        </div>
+        <div id="screen-grid" class="screen-grid"></div>
+      </section>
+
+      <section class="live-demo" id="demo">
+        <div class="section-heading compact">
+          <p class="eyebrow">Demo connectee au backend</p>
+          <h2>Dossier patient fonctionnel</h2>
+        </div>
+        <div class="workspace">
+          <form id="patient-form" class="panel">
+            <h3>Nouveau patient</h3>
+            <input name="firstName" placeholder="Prenom" required>
+            <input name="lastName" placeholder="Nom" required>
+            <input name="birthDate" type="date">
+            <input name="email" placeholder="Email">
+            <input name="phone" placeholder="Telephone">
+            <button>Creer</button>
+          </form>
+
+          <section class="panel patient-panel">
+            <h3>Patients</h3>
+            <div id="patients"></div>
+          </section>
+
+          <section class="panel record-panel">
+            <h3>Dossier selectionne</h3>
+            <div id="record" class="record-empty">Selectionne un patient.</div>
+          </section>
+        </div>
+      </section>
+
+      <section class="architecture" id="architecture">
+        <div class="section-heading compact">
+          <p class="eyebrow">Architecture cible</p>
+          <h2>Socle technique scalable</h2>
+        </div>
+        <div class="architecture-map">
+          <span>Web / Mobile</span>
+          <span>API Gateway</span>
+          <span>Services dossiers</span>
+          <span>PostgreSQL</span>
+          <span>Stockage S3 Suisse</span>
+          <span>FHIR / HL7 / DICOM</span>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
